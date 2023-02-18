@@ -1,1 +1,1 @@
-![ishikawa](https://www.canva.com/design/DAFa3-Tb2AY/view)
+![ishikawa](https://www.canva.com/design/DAFa3-Tb2AY/W0gIxRzp4QjeXsAzL6cnIQ/view?utm_content=DAFa3-Tb2AY&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
