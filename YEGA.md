@@ -1,1 +1,1 @@
-![ishikawa](https://www.canva.com/design/DAFa3-Tb2AY/W0gIxRzp4QjeXsAzL6cnIQ/view?utm_content=DAFa3-Tb2AY&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
+![ishikawa](https://i.postimg.cc/brQjHdtW/Whats-App-Image-2023-02-17-at-7-14-02-PM.jpg)
